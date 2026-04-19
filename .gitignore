@@ -21,3 +21,12 @@ pnpm-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Local runtime logs
+*.log
+error.log
+
+# Generated API schema artifacts
+openapi.json
+*_OpenAPI.json
+require.json
